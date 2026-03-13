@@ -19,5 +19,5 @@ MATLAB
 
 ## Author
 
-Karla Winter Eilor
+Karla Winter Eilor, 
 Mechanical Engineering Student
